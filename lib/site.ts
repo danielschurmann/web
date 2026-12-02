@@ -27,7 +27,7 @@ export const siteConfig = {
   url: siteUrl,
   logo: `${siteUrl}/icon`,
   socialImage: `${siteUrl}/opengraph-image`,
-  whatsappNumber: process.env.NEXT_PUBLIC_WHATSAPP_NUMBER ?? "",
+  whatsappNumber: "5491124789304",
   contactEmail: process.env.CONTACT_NOTIFY_EMAIL ?? "",
   city: "Buenos Aires",
   country: "Argentina",
